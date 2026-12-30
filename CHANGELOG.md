@@ -1,6 +1,8 @@
 ## 0.8.5 — 2026-12-30
 - App Lock 2-minute grace, Choose app Add/Remove lock, Reset code. Update BOTH phones.
-- APK 0.8.5 code 36, 9349531 bytes, SHA-256 3b34f771d178df9c8a1c1e546eca90476db4020c44e55937d8670a5aacf7af61.  ## 0.7.20 — 2026-12-29 — reference UI + fast update check
+- APK 0.8.5 code 36, 9349531 bytes, SHA-256 3b34f771d178df9c8a1c1e546eca90476db4020c44e55937d8670a5aacf7af61.
+
+## 0.7.20 — 2026-12-29 — reference UI + fast update check
 - Reference UI applied: slate background, blue + green accents,
   tighter corners, Quick tools tiles (Lock/Ring/Call/Torch/Wake/Video).
   LOCKED/call/QR screens recolored. UI-only, all features/security kept.
