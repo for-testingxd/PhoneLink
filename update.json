@@ -3,6 +3,5 @@
   "versionCode": 35,
   "apkUrl": "https://raw.githubusercontent.com/for-testingxd/PhoneLink/main/PhoneLink.apk",
   "sha256": "c2b02dacf8471a2063d7e741c899ef716078d635c92297ab42295b62ee9f9dc7",
-  "size": 9349531,
   "notes": "App Lock code pad + badge, Accessibility-off/low-battery warnings, same signer, update BOTH phones."
 }
