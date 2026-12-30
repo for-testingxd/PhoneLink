@@ -1,7 +1,7 @@
 {
-  "versionName": "0.8.10",
-  "versionCode": 41,
+  "versionName": "0.8.11",
+  "versionCode": 42,
   "apkUrl": "https://raw.githubusercontent.com/for-testingxd/PhoneLink/main/PhoneLink.apk",
-  "sha256": "c4a9f64a5f265d25591a95606a959e0f2326e8e6bb147c70192957e182d711fd",
-  "notes": "Old UI back, security hardening, internet mode. Update BOTH phones."
+  "sha256": "154ab3774524b1148e6f15daa4998c048ccd5cf1f5696174e54dfd69398f5cdd",
+  "notes": "Offline/Connecting/Connected fix. Update BOTH phones."
 }
