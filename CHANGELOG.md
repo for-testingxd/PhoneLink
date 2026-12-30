@@ -1,3 +1,7 @@
+## 0.8.10 — 2026-12-31
+- Old UI back, security hardening, internet mode. Update BOTH phones.
+- APK 0.8.10 code 41, 9357723 bytes, SHA-256 c4a9f64a5f265d25591a95606a959e0f2326e8e6bb147c70192957e182d711fd.
+
 ## 0.8.5 — 2026-12-30
 - App Lock 2-minute grace, Choose app Add/Remove lock, Reset code. Update BOTH phones.
 - APK 0.8.5 code 36, 9349531 bytes, SHA-256 3b34f771d178df9c8a1c1e546eca90476db4020c44e55937d8670a5aacf7af61.
