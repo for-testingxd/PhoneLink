@@ -1,7 +1,7 @@
 {
-  "versionName": "0.8.5",
-  "versionCode": 36,
+  "versionName": "0.8.7",
+  "versionCode": 38,
   "apkUrl": "https://raw.githubusercontent.com/for-testingxd/PhoneLink/main/PhoneLink.apk",
-  "sha256": "3b34f771d178df9c8a1c1e546eca90476db4020c44e55937d8670a5aacf7af61",
-  "notes": "App Lock 2-minute grace, Choose app Add/Remove lock, Reset code. Update BOTH phones."
+  "sha256": "d90862d72dc5c3c8a270eaef530eafedc3a03e87aa8cc03891bbed04302db451",
+  "notes": "Premium overview, device rename, internet mode, honest FPS. Update BOTH phones."
 }
