@@ -1,7 +1,8 @@
 {
-  "versionName": "0.8.3",
-  "versionCode": 34,
+  "versionName": "0.8.4",
+  "versionCode": 35,
   "apkUrl": "https://raw.githubusercontent.com/for-testingxd/PhoneLink/main/PhoneLink.apk",
-  "sha256": "d0136414f2a69b9ccb4a54aa989015ac04c44da6755c2767906343bb80d210d0",
-  "notes": "Security fix: fake Ask-to-unlock notification button blocked with secret one-time code. Cut 3.5MB unused art, APK now ~9.3MB. Same signer. Update BOTH phones."
+  "sha256": "c2b02dacf8471a2063d7e741c899ef716078d635c92297ab42295b62ee9f9dc7",
+  "size": 9349531,
+  "notes": "App Lock code pad + badge, Accessibility-off/low-battery warnings, same signer, update BOTH phones."
 }
