@@ -1,7 +1,7 @@
 {
-  "versionName": "0.8.7",
-  "versionCode": 38,
+  "versionName": "0.8.9",
+  "versionCode": 40,
   "apkUrl": "https://raw.githubusercontent.com/for-testingxd/PhoneLink/main/PhoneLink.apk",
-  "sha256": "d90862d72dc5c3c8a270eaef530eafedc3a03e87aa8cc03891bbed04302db451",
-  "notes": "Premium overview, device rename, internet mode, honest FPS. Update BOTH phones."
+  "sha256": "99908608c8300fd41ae267b0d2aad4a39b3b8d50503116ad23bd36a6e0fd3ec3",
+  "notes": "Pop UI day/night, security hardening, internet mode. Update BOTH phones."
 }
