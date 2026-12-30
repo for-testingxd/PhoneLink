@@ -1,3 +1,7 @@
+## 0.8.12 — 2026-12-31
+- Faster update check, IP optional. Update BOTH phones.
+- APK 0.8.12 code 43, 9361819 bytes, SHA-256 5332f1d6506d38897dee5e8d3922bf5f0801b8f897d8bc217afd211e0c1936be.
+
 ## 0.8.11 — 2026-12-31
 - Offline/Connecting/Connected fix. Update BOTH phones.
 - APK 0.8.11 code 42, 9361819 bytes, SHA-256 154ab3774524b1148e6f15daa4998c048ccd5cf1f5696174e54dfd69398f5cdd.
