@@ -10,14 +10,14 @@
 block the gallery, view the screen and tap on it. Everything is
 visible on the brother phone. No hidden mode, no cloud, no account.
 
-![Version](https://img.shields.io/badge/version-0.8.10-0ea5a4)
+![Version](https://img.shields.io/badge/version-0.8.11-0ea5a4)
 ![Android](https://img.shields.io/badge/Android-8%2B-3ddc84)
 ![Kotlin](https://img.shields.io/badge/Kotlin-100%25-7f52ff)
 ![Encryption](https://img.shields.io/badge/X25519%20%2B%20AES--256--GCM-111827)
 
 </div>
 
-> **Current version: v0.8.10** (versionCode 41) · APK ~8.9 MB ·
+> **Current version: v0.8.11** (versionCode 42) · APK ~8.9 MB ·
 > Screenshots allowed on normal screens, BOTH in-app online
 > update and manual GitHub Releases APK stay.
 
