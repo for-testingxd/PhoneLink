@@ -1,3 +1,7 @@
+## 0.8.11 — 2026-12-31
+- Offline/Connecting/Connected fix. Update BOTH phones.
+- APK 0.8.11 code 42, 9361819 bytes, SHA-256 154ab3774524b1148e6f15daa4998c048ccd5cf1f5696174e54dfd69398f5cdd.
+
 ## 0.8.10 — 2026-12-31
 - Old UI back, security hardening, internet mode. Update BOTH phones.
 - APK 0.8.10 code 41, 9357723 bytes, SHA-256 c4a9f64a5f265d25591a95606a959e0f2326e8e6bb147c70192957e182d711fd.
