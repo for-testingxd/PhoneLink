@@ -1,3 +1,7 @@
+## 0.8.15 — 2026-12-31
+- Security fixes, faster install/startup. Update BOTH phones.
+- APK 0.8.15 code 46, 9365915 bytes, SHA-256 5655851f1c8bf3819be465f568d1b5f7d77a3381b4691ea0ce018dfcbd00b7db.
+
 ## 0.8.13 — 2026-12-31
 - Colorful UI, pill tabs. Update BOTH phones.
 - APK 0.8.13 code 44, 9361819 bytes, SHA-256 93c23300ecf6d69d697d7a7cbd121e1615e9c07b7ee3db0fc2d37c8016f9bad7.
