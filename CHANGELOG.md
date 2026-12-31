@@ -1,3 +1,7 @@
+## 0.8.13 — 2026-12-31
+- Colorful UI, pill tabs. Update BOTH phones.
+- APK 0.8.13 code 44, 9361819 bytes, SHA-256 93c23300ecf6d69d697d7a7cbd121e1615e9c07b7ee3db0fc2d37c8016f9bad7.
+
 ## 0.8.12 — 2026-12-31
 - Faster update check, IP optional. Update BOTH phones.
 - APK 0.8.12 code 43, 9361819 bytes, SHA-256 5332f1d6506d38897dee5e8d3922bf5f0801b8f897d8bc217afd211e0c1936be.
