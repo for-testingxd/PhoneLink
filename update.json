@@ -1,7 +1,7 @@
 {
-  "versionName": "0.8.12",
-  "versionCode": 43,
+  "versionName": "0.8.13",
+  "versionCode": 44,
   "apkUrl": "https://raw.githubusercontent.com/for-testingxd/PhoneLink/main/PhoneLink.apk",
-  "sha256": "5332f1d6506d38897dee5e8d3922bf5f0801b8f897d8bc217afd211e0c1936be",
-  "notes": "Faster update check, IP optional. Update BOTH phones."
+  "sha256": "93c23300ecf6d69d697d7a7cbd121e1615e9c07b7ee3db0fc2d37c8016f9bad7",
+  "notes": "Colorful UI, pill tabs. Update BOTH phones."
 }
