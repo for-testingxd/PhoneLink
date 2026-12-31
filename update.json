@@ -1,7 +1,7 @@
 {
-  "versionName": "0.8.17",
-  "versionCode": 48,
+  "versionName": "0.8.18",
+  "versionCode": 49,
   "apkUrl": "https://raw.githubusercontent.com/for-testingxd/PhoneLink/main/PhoneLink.apk",
-  "sha256": "d8248de9149ab0c9526ca17bd873db230680ef7b7cb0e1d463d01c4d478eaeec",
-  "notes": "App Lock 30s grace, accessibility fix. Update BOTH phones."
+  "sha256": "ac0663eb04c8b8512b95b935bb04a26eb77d59e8cdcb97fe245cc887f3352c05",
+  "notes": "App Lock no timer, back locks. Update BOTH phones."
 }
