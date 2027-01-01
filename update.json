@@ -1,7 +1,7 @@
 {
-  "versionName": "0.8.27",
-  "versionCode": 58,
+  "versionName": "0.8.28",
+  "versionCode": 59,
   "apkUrl": "https://raw.githubusercontent.com/for-testingxd/PhoneLink/main/PhoneLink.apk",
-  "sha256": "ea40a2fd8e20d7bc5f99c70b74a03dc373c1fdde037c7bc057fada196f552bd7",
-  "notes": "Ping test"
+  "sha256": "76c9e85aed0ff715b34ef37d614611bd182cdaee21a77504a6f1e5d665cd815c",
+  "notes": "Ping diagnostic"
 }
