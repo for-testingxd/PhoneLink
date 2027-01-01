@@ -1,7 +1,7 @@
 {
-  "versionName": "0.8.18",
-  "versionCode": 49,
+  "versionName": "0.8.20",
+  "versionCode": 51,
   "apkUrl": "https://raw.githubusercontent.com/for-testingxd/PhoneLink/main/PhoneLink.apk",
-  "sha256": "ac0663eb04c8b8512b95b935bb04a26eb77d59e8cdcb97fe245cc887f3352c05",
-  "notes": "App Lock no timer, back locks. Update BOTH phones."
+  "sha256": "7b7eb295c444cae931b7fdba25b4ab9a3bd258b4d5bde53c7d049cd22d67d803",
+  "notes": "Always connected fix. Update BOTH phones."
 }
