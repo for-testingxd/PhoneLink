@@ -1,7 +1,7 @@
 {
-  "versionName": "0.8.20",
-  "versionCode": 51,
+  "versionName": "0.8.22",
+  "versionCode": 53,
   "apkUrl": "https://raw.githubusercontent.com/for-testingxd/PhoneLink/main/PhoneLink.apk",
-  "sha256": "7b7eb295c444cae931b7fdba25b4ab9a3bd258b4d5bde53c7d049cd22d67d803",
+  "sha256": "d4716a474954ddb5050e537650455b269448206282b71c15e91fad56d09f2a2e",
   "notes": "Always connected fix. Update BOTH phones."
 }
