@@ -1,7 +1,7 @@
 {
-  "versionName": "0.8.33",
-  "versionCode": 64,
+  "versionName": "0.8.35",
+  "versionCode": 66,
   "apkUrl": "https://raw.githubusercontent.com/for-testingxd/PhoneLink/main/PhoneLink.apk",
-  "sha256": "3d6dcc5e20397536d976fe066060e31591d29425e20bc6bb519203736a077e6e",
-  "notes": "Reliability"
+  "sha256": "bb4f0b413311fce12bf22e8942d53c3a9e28c54702abeebf34e1e655bfc073dc",
+  "notes": "Performance"
 }
