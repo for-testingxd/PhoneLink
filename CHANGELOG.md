@@ -1,5 +1,13 @@
 ## 0.8.36 — 2027-01-02
-- Instant view. Update BOTH phones.
+- Cumulative changes since v0.8.15 (v0.8.16-v0.8.36). Update BOTH phones.
+- Accessibility connected status.
+- AppLock no-timer relock.
+- Always-connected idle/screen-off; outside-home relay reconnect.
+- Ping graph/diagnostic.
+- Crash/lifecycle fixes; command expiry.
+- Performance/battery: dedupe, lazy apps, sampled logs.
+- Button/status UI.
+- Instant View: no Decline banner/Stop.
 - APK 0.8.36 code 67, 9378203 bytes, SHA-256 4b09cb9acb5f29ea95b298bf318dde94bb747d39857de386da78494147239eaf.
 
 ## 0.8.15 — 2026-12-31
@@ -731,7 +739,3 @@ Not yet run on a real phone.
 - Cameras stay independent: controller camera can be OFF while
   brother camera is ON in a video call.
 - Same signer, same permissions as 0.7.13.
-## 0.8.36 — 2027-01-02
-- Instant view. Update BOTH phones.
-- APK 0.8.36 code 67, 9378203 bytes, SHA-256 
-
