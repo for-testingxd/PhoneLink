@@ -1,3 +1,7 @@
+## 0.8.36 — 2027-01-02
+- Instant view. Update BOTH phones.
+- APK 0.8.36 code 67, 9378203 bytes, SHA-256 4b09cb9acb5f29ea95b298bf318dde94bb747d39857de386da78494147239eaf.
+
 ## 0.8.15 — 2026-12-31
 - Security fixes, faster install/startup. Update BOTH phones.
 - APK 0.8.15 code 46, 9365915 bytes, SHA-256 5655851f1c8bf3819be465f568d1b5f7d77a3381b4691ea0ce018dfcbd00b7db.
@@ -727,3 +731,7 @@ Not yet run on a real phone.
 - Cameras stay independent: controller camera can be OFF while
   brother camera is ON in a video call.
 - Same signer, same permissions as 0.7.13.
+## 0.8.36 — 2027-01-02
+- Instant view. Update BOTH phones.
+- APK 0.8.36 code 67, 9378203 bytes, SHA-256 
+
